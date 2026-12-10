@@ -1,0 +1,98 @@
+{
+  "doctorExtras": {
+    "doctor-001": { "rating": 4.8, "reviews": 124, "experienceYears": 12, "price": 60.0 },
+    "doctor-002": { "rating": 5.0, "reviews": 302, "experienceYears": 10, "price": 110.0 }
+  },
+  "doctors": [
+    {
+      "id": "doctor-101",
+      "name": "Dr. Ana Munteanu",
+      "specialty": "Ophthalmologist",
+      "distance": "7 Grenoble St - 2.1KM from you",
+      "avatarUrl": "https://images.unsplash.com/photo-1594824813574-1296c5c02b37?auto=format&fit=crop&w=160&q=80",
+      "isFavorite": false,
+      "rating": 4.7, "reviews": 98, "experienceYears": 9, "price": 70.0
+    },
+    {
+      "id": "doctor-102",
+      "name": "Dr. Vasile Bivol",
+      "specialty": "ENT Specialist",
+      "distance": "3 Dacia Blvd - 1.8KM from you",
+      "avatarUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=160&q=80",
+      "isFavorite": false,
+      "rating": 4.6, "reviews": 76, "experienceYears": 15, "price": 65.0
+    },
+    {
+      "id": "doctor-103",
+      "name": "Dr. Mariana Ciorba",
+      "specialty": "Orthodontist",
+      "distance": "5 Ismail St - 850M from you",
+      "avatarUrl": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=160&q=80",
+      "isFavorite": false,
+      "rating": 4.9, "reviews": 211, "experienceYears": 11, "price": 95.0
+    },
+    {
+      "id": "doctor-104",
+      "name": "Dr. Ion Ceban",
+      "specialty": "Pulmonologist",
+      "distance": "29 Testemitanu St - 1.5KM from you",
+      "avatarUrl": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=160&q=80",
+      "isFavorite": false,
+      "rating": 4.8, "reviews": 143, "experienceYears": 18, "price": 90.0
+    },
+    {
+      "id": "doctor-105",
+      "name": "Dr. Natalia Cheptene",
+      "specialty": "Dermatologist",
+      "distance": "88 Mihai Viteazul St - 800M from you",
+      "avatarUrl": "https://images.unsplash.com/photo-1594824813574-1296c5c02b37?auto=format&fit=crop&w=160&q=80",
+      "isFavorite": false,
+      "rating": 4.9, "reviews": 187, "experienceYears": 8, "price": 72.0
+    },
+    {
+      "id": "doctor-106",
+      "name": "Dr. Radu Cazacu",
+      "specialty": "Cardiologist",
+      "distance": "24 Andrei Doga St - 1.1KM from you",
+      "avatarUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=160&q=80",
+      "isFavorite": false,
+      "rating": 5.0, "reviews": 256, "experienceYears": 22, "price": 115.0
+    },
+    {
+      "id": "doctor-107",
+      "name": "Dr. Elena Rusu",
+      "specialty": "Otolaryngologist",
+      "distance": "20 Toma Ciorba St - 2.4KM from you",
+      "avatarUrl": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=160&q=80",
+      "isFavorite": false,
+      "rating": 4.5, "reviews": 54, "experienceYears": 6, "price": 60.0
+    },
+    {
+      "id": "doctor-108",
+      "name": "Dr. Oleg Gurau",
+      "specialty": "Dental Surgeon",
+      "distance": "11 Columna St - 3.0KM from you",
+      "avatarUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=160&q=80",
+      "isFavorite": false,
+      "rating": 4.8, "reviews": 132, "experienceYears": 16, "price": 120.0
+    },
+    {
+      "id": "doctor-109",
+      "name": "Dr. Svetlana Tofan",
+      "specialty": "Pediatrician",
+      "distance": "14 Puskin St - 1.4KM from you",
+      "avatarUrl": "https://images.unsplash.com/photo-1594824813574-1296c5c02b37?auto=format&fit=crop&w=160&q=80",
+      "isFavorite": false,
+      "rating": 4.8, "reviews": 165, "experienceYears": 13, "price": 65.0
+    },
+    {
+      "id": "doctor-110",
+      "name": "Dr. Mihai Gane",
+      "specialty": "Optometrist",
+      "distance": "2 Kiev St - 650M from you",
+      "avatarUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=160&q=80",
+      "isFavorite": false,
+      "rating": 4.4, "reviews": 41, "experienceYears": 5, "price": 50.0
+    }
+  ]
+}
